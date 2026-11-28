@@ -26,4 +26,4 @@ Before UIUC, I did my B.Tech in Computer Science at NIT Trichy.
 
 <p><a href="{{ '/research/' | relative_url }}">Publications &rarr;</a></p>
 
-<img class="corner-bear" src="{{ '/files/koala.svg' | relative_url }}" alt="" aria-hidden="true">
+<img class="corner-bear" src="{{ '/files/panda.svg' | relative_url }}" alt="" aria-hidden="true">

@@ -21,4 +21,4 @@ permalink: /research/
   {% endif %}
 {% endfor %}
 
-<img class="corner-bear" src="{{ '/files/koala.svg' | relative_url }}" alt="" aria-hidden="true">
+<img class="corner-bear" src="{{ '/files/panda.svg' | relative_url }}" alt="" aria-hidden="true">
