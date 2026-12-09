@@ -1,6 +1,12 @@
 # Newest first within each type. type: journal | conference | manuscript
 # Your name is bolded automatically wherever it matches author.name in _config.yml.
 
+- title: "Efficient Single-Server Stateful PIR Using Format-Preserving Encryption"
+  url: https://eprint.iacr.org/2026/437
+  authors: "Pranav Shriram Arunachalaramanan, Ling Ren"
+  venue: "USENIX Security 2027"
+  type: conference
+
 - title: "Efficient Private Range Queries on Public Data"
   url: https://eprint.iacr.org/2026/429
   authors: "Pranav Shriram Arunachalaramanan, Ananya Appan, David Heath, Ling Ren"
@@ -44,9 +50,4 @@
 - title: "Revisiting Malicious Private Aggregation: Formalization, Weaknesses, and Enhancements"
   url: https://eprint.iacr.org/2026/2074
   authors: "Ananya Appan, Pranav Shriram Arunachalaramanan, David Heath, Ling Ren"
-  type: manuscript
-
-- title: "Efficient Single-Server Stateful PIR Using Format-Preserving Encryption"
-  url: https://eprint.iacr.org/2026/437
-  authors: "Pranav Shriram Arunachalaramanan, Ling Ren"
   type: manuscript
